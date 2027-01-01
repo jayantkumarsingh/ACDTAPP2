@@ -44,7 +44,7 @@
     <nav class="docs-topics" aria-label="Documentation topics">
       <div class="docs-topic-group">
         <p>Using the simulator</p>
-        <ul><li><a href="/ACDTAPP2/docs/">Getting started</a></li><li><a href="/ACDTAPP2/docs/satellite-visibility/">Satellites and visibility</a></li><li><a href="/ACDTAPP2/docs/vdl-mode-2/">VDL Mode 2</a></li><li><a href="/ACDTAPP2/docs/aircraft-and-antenna/">Aircraft and antenna setup</a></li><li><a href="/ACDTAPP2/docs/helicopters/">Helicopters</a></li><li><a href="/ACDTAPP2/docs/antenna-gain/">Antenna gain and link margin</a></li><li><a href="/ACDTAPP2/docs/kml-replay/">KML flight replay</a></li><li><a href="/ACDTAPP2/docs/compare-routes/">Compare routes</a></li></ul>
+        <ul><li><a href="/ACDTAPP2/docs/">Getting started</a></li><li><a href="/ACDTAPP2/docs/satellite-visibility/">Satellites and visibility</a></li><li><a href="/ACDTAPP2/docs/inmarsat-spot-beams/">Synthetic Inmarsat spot beams</a></li><li><a href="/ACDTAPP2/docs/vdl-mode-2/">VDL Mode 2</a></li><li><a href="/ACDTAPP2/docs/aircraft-and-antenna/">Aircraft and antenna setup</a></li><li><a href="/ACDTAPP2/docs/helicopters/">Helicopters</a></li><li><a href="/ACDTAPP2/docs/antenna-gain/">Antenna gain and link margin</a></li><li><a href="/ACDTAPP2/docs/kml-replay/">KML flight replay</a></li><li><a href="/ACDTAPP2/docs/compare-routes/">Compare routes</a></li></ul>
       </div><div class="docs-topic-group">
         <p>Reference</p>
         <ul><li><a href="/ACDTAPP2/docs/mathematical-model/">Mathematical model</a></li><li><a href="/ACDTAPP2/docs/data-sources/">Data sources and references</a></li><li><a href="/ACDTAPP2/docs/troubleshooting/">Troubleshooting</a></li></ul>
@@ -57,8 +57,11 @@
     <p class="docs-path"><a href="/ACDTAPP2/docs/">Docs</a> <span aria-hidden="true">/</span> Release history</p>
     <h1>Change log</h1>
     <p class="lede">Follow the release timeline for ACDT.</p><p>Upcoming changes appear first. Published releases use Eastern time. December 8, 2026 marked ACDT’s first major public release.</p>
+<h2>December 29, 2026</h2>
+<p>Released on ACDTApp.</p>
+<ul><li>Added local setup files that save and restore aircraft, antenna patterns and RF settings for all three networks. Load a saved file from the toolbar or Settings, and save an installation after guided setup.</li><li>Fixed-wing VHF antennas default to the underside and retain their own mount when switching networks.</li><li>Leaflet zoom buttons and map attribution follow the simulator theme.</li></ul>
 <h2>December 28, 2026</h2>
-<p>Released on ACDTApp2.</p>
+<p>Released on ACDTApp and ACDTApp2.</p>
 <ul><li>Map labels, RF settings and results now name the transmitter and receiver for each satellite and VDL path. Arrows point toward the receiver.</li></ul>
 <ul><li>The aircraft map label shows uplink and downlink margins and received power for two-way SATCOM and VDL Mode 2. Amber identifies the limiting direction and red flags a failed threshold.</li></ul>
 <ul><li>Added optional aircraft transmit for Iridium and Inmarsat. Live and route assessments can now require both uplink and downlink margins to pass on the same satellite.</li></ul>
